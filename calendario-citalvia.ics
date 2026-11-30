@@ -1279,4 +1279,160 @@ ACTION:DISPLAY
 DESCRIPTION:Citalvia · Calcedo regla del Hotmail en 10 min
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:citalvia-w49-1@citalvia.com
+DTSTAMP:20261130T093927Z
+DTSTART;TZID=Europe/Madrid:20261130T100000
+DTEND;TZID=Europe/Madrid:20261130T101500
+SUMMARY:Citalvia · IG+FB · Historia (Instagram + Facebook)
+DESCRIPTION:Historia (Instagram + Facebook) — Ya han pasado las 10:00: s
+ úbela en cuanto puedas. Sticker → Enlace: https://www.citalvia.com/gui
+ as/mensaje-ausencia-whatsapp-business-compraventa/?utm_source=instagram&u
+ tm_medium=story · texto «Guía: mensaje de ausencia»\nArchivos y texto
+ s: https://claude.ai/artifact/9G7D2BFmtCHk4mvxrSD7aU (Semana 30 nov – 6
+  dic · Lunes 30)
+URL:https://claude.ai/artifact/9G7D2BFmtCHk4mvxrSD7aU
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:Citalvia · IG+FB · Historia (Instagram + Facebook)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citalvia-w49-2@citalvia.com
+DTSTAMP:20261130T093927Z
+DTSTART;TZID=Europe/Madrid:20261201T083000
+DTEND;TZID=Europe/Madrid:20261201T084500
+SUMMARY:Citalvia · LinkedIn · LinkedIn
+DESCRIPTION:LinkedIn · texto + imagen «Dije llegará. Ya contesta» — 
+ Publícalo desde tu perfil personal\; después la página de Citalvia lo 
+ comparte. El enlace\, en el primer comentario.\nArchivos y textos: https:
+ //claude.ai/artifact/9G7D2BFmtCHk4mvxrSD7aU (Semana 30 nov – 6 dic · M
+ artes 1)
+URL:https://claude.ai/artifact/9G7D2BFmtCHk4mvxrSD7aU
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:Citalvia · LinkedIn · LinkedIn
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citalvia-w49-3@citalvia.com
+DTSTAMP:20261130T093927Z
+DTSTART;TZID=Europe/Madrid:20261201T193000
+DTEND;TZID=Europe/Madrid:20261201T194500
+SUMMARY:Citalvia · IG+FB · Reel «3 preguntas de cliente» 
+DESCRIPTION:Reel «3 preguntas de cliente» \nArchivos y textos: https://c
+ laude.ai/artifact/9G7D2BFmtCHk4mvxrSD7aU (Semana 30 nov – 6 dic · Mart
+ es 1)
+URL:https://claude.ai/artifact/9G7D2BFmtCHk4mvxrSD7aU
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:Citalvia · IG+FB · Reel «3 preguntas de cliente» 
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citalvia-w49-4@citalvia.com
+DTSTAMP:20261130T093927Z
+DTSTART;TZID=Europe/Madrid:20261201T210000
+DTEND;TZID=Europe/Madrid:20261201T211500
+SUMMARY:Citalvia · TikTok · TikTok
+DESCRIPTION:TikTok · mismo reel · título «3 preguntas de cliente a la 
+ demo» \nArchivos y textos: https://claude.ai/artifact/9G7D2BFmtCHk4mvxrS
+ D7aU (Semana 30 nov – 6 dic · Martes 1)
+URL:https://claude.ai/artifact/9G7D2BFmtCHk4mvxrSD7aU
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:Citalvia · TikTok · TikTok
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citalvia-w49-5@citalvia.com
+DTSTAMP:20261130T093927Z
+DTSTART;TZID=Europe/Madrid:20261202T100000
+DTEND;TZID=Europe/Madrid:20261202T101500
+SUMMARY:Citalvia · IG+FB · Historia (Instagram + Facebook)
+DESCRIPTION:Historia (Instagram + Facebook) — Sticker → Enlace: https:
+ //www.citalvia.com/demo/?utm_source=instagram&utm_medium=story · texto 
+ «Prueba la demo»\nArchivos y textos: https://claude.ai/artifact/9G7D2BF
+ mtCHk4mvxrSD7aU (Semana 30 nov – 6 dic · Miércoles 2)
+URL:https://claude.ai/artifact/9G7D2BFmtCHk4mvxrSD7aU
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:Citalvia · IG+FB · Historia (Instagram + Facebook)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citalvia-w49-6@citalvia.com
+DTSTAMP:20261130T093927Z
+DTSTART;TZID=Europe/Madrid:20261203T083000
+DTEND;TZID=Europe/Madrid:20261203T084500
+SUMMARY:Citalvia · LinkedIn · LinkedIn
+DESCRIPTION:LinkedIn · documento PDF «El mensaje de ausencia de tu compr
+ aventa» — Publícalo desde tu perfil personal\; después la página de
+  Citalvia lo comparte. El enlace\, en el primer comentario. Súbelo como 
+ documento (Añadir documento → PDF) con el título «El mensaje de ause
+ ncia de tu compraventa».\nArchivos y textos: https://claude.ai/artifact/
+ 9G7D2BFmtCHk4mvxrSD7aU (Semana 30 nov – 6 dic · Jueves 3)
+URL:https://claude.ai/artifact/9G7D2BFmtCHk4mvxrSD7aU
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:Citalvia · LinkedIn · LinkedIn
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citalvia-w49-7@citalvia.com
+DTSTAMP:20261130T093927Z
+DTSTART;TZID=Europe/Madrid:20261203T130000
+DTEND;TZID=Europe/Madrid:20261203T131500
+SUMMARY:Citalvia · IG+FB · Carrusel «Automóviles Calcedo ya atiende a 
+ sus compradores con Citalvia» (6 imágenes)
+DESCRIPTION:Carrusel «Automóviles Calcedo ya atiende a sus compradores c
+ on Citalvia» (6 imágenes)\nArchivos y textos: https://claude.ai/artifac
+ t/9G7D2BFmtCHk4mvxrSD7aU (Semana 30 nov – 6 dic · Jueves 3)
+URL:https://claude.ai/artifact/9G7D2BFmtCHk4mvxrSD7aU
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:Citalvia · IG+FB · Carrusel «Automóviles Calcedo ya atiend
+ e a sus compradores con Citalvia» (6 imágenes)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citalvia-w49-8@citalvia.com
+DTSTAMP:20261130T093927Z
+DTSTART;TZID=Europe/Madrid:20261203T190000
+DTEND;TZID=Europe/Madrid:20261203T191500
+SUMMARY:Citalvia · TikTok · TikTok
+DESCRIPTION:TikTok · mismo carrusel (modo foto) · título «Automóviles
+  Calcedo\, con Citalvia» \nArchivos y textos: https://claude.ai/artifact
+ /9G7D2BFmtCHk4mvxrSD7aU (Semana 30 nov – 6 dic · Jueves 3)
+URL:https://claude.ai/artifact/9G7D2BFmtCHk4mvxrSD7aU
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:Citalvia · TikTok · TikTok
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citalvia-w49-9@citalvia.com
+DTSTAMP:20261130T093927Z
+DTSTART;TZID=Europe/Madrid:20261204T200000
+DTEND;TZID=Europe/Madrid:20261204T201500
+SUMMARY:Citalvia · IG+FB · Historia (Instagram + Facebook)
+DESCRIPTION:Historia (Instagram + Facebook) — Sticker → Enlace: https:
+ //www.citalvia.com/demo/?utm_source=instagram&utm_medium=story · texto 
+ «14 días gratis»\nArchivos y textos: https://claude.ai/artifact/9G7D2B
+ FmtCHk4mvxrSD7aU (Semana 30 nov – 6 dic · Viernes 4)
+URL:https://claude.ai/artifact/9G7D2BFmtCHk4mvxrSD7aU
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:Citalvia · IG+FB · Historia (Instagram + Facebook)
+END:VALARM
+END:VEVENT
 END:VCALENDAR
