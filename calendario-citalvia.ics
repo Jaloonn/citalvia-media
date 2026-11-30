@@ -1245,9 +1245,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:citalvia-calcedo-regla-20261130@citalvia.com
-DTSTAMP:20261128T173500Z
-DTSTART;TZID=Europe/Madrid:20261130T110000
-DTEND;TZID=Europe/Madrid:20261130T111500
+DTSTAMP:20261130T095500Z
+DTSTART;TZID=Europe/Madrid:20261130T113000
+DTEND;TZID=Europe/Madrid:20261130T114500
 SUMMARY:Citalvia · Calcedo: regla de reenvío en su Hotmail (videollamada)
 DESCRIPTION:Raquel (Automóviles Calcedo) dijo «Vale\, lo hacemos el lunes
  ». El viernes 27 a las 19:36 escribió «Nosotros no utilizamos Outlook»
