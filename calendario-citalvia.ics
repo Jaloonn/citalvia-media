@@ -1435,4 +1435,35 @@ ACTION:DISPLAY
 DESCRIPTION:Citalvia · IG+FB · Historia (Instagram + Facebook)
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:citalvia-premier-20261130@citalvia.com
+DTSTAMP:20261130T141000Z
+DTSTART;TZID=Europe/Madrid:20261130T173000
+DTEND;TZID=Europe/Madrid:20261130T174500
+SUMMARY:Citalvia · Premier Vehículos (llamada 10 min)
+DESCRIPTION:Llamada/videollamada de 10 min con Premier Vehículos (calle Su
+ ecia 33\, Madrid; web premiervehiculos.com en Dealcar). WhatsApp 672 294 7
+ 70. Dijeron «Hablamos cuando puedas» y «Creo que a esa hora sin problem
+ a» (confirmar si es hoy 17:30 o mañana 11:00).\nGuion: 1) Qué les preoc
+ upa hoy: ¿quién contesta la web y WhatsApp fuera de horario? ¿cuántos 
+ contactos de coches.net a la semana? 2) Enseñar la demo con su stock (cit
+ alvia.com/probar/?c=premier-vehiculos&v=1): preguntar por el Audi Q5 40 TD
+ I quattro y ver la ficha. 3) coches.net: el aviso llega con la respuesta p
+ reparada y se contesta con un botón. 4) Dealcar: se pega una línea en «
+ Script personalizado»\, no cambia nada de su web. 5) Prueba gratis 14 dí
+ as. Precio solo si preguntan: Profesional\, 149 € + IVA/mes los 3 primer
+ os meses si empiezan la prueba antes del 7/12 (luego 299 €)\, sin perman
+ encia.\nSi dicen que sí: condiciones de la prueba + DPA (plantilla en Dri
+ ve)\, email para los avisos y OK por escrito para leer su stock.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Citalvia · Premier Vehículos en 1 hora
+TRIGGER:-PT1H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Citalvia · Premier Vehículos en 10 minutos
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
 END:VCALENDAR
