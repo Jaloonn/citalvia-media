@@ -1466,4 +1466,160 @@ DESCRIPTION:Citalvia · Premier Vehículos en 10 minutos
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:citalvia-w50-1@citalvia.com
+DTSTAMP:20261207T130537Z
+DTSTART;TZID=Europe/Madrid:20261207T100000
+DTEND;TZID=Europe/Madrid:20261207T101500
+SUMMARY:Citalvia · IG+FB · Historia (Instagram + Facebook)
+DESCRIPTION:Historia (Instagram + Facebook) — Sticker → Enlace: https:
+ //www.citalvia.com/guias/contestar-contactos-portales-coches/?utm_source=
+ instagram&utm_medium=story · texto «Qué contestar»\nArchivos y textos
+ : https://claude.ai/artifact/QysqR5PUJT6MAeFYL771Rv (Semana 7 – 13 dic 
+ · Lunes 7)
+URL:https://claude.ai/artifact/QysqR5PUJT6MAeFYL771Rv
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:Citalvia · IG+FB · Historia (Instagram + Facebook)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citalvia-w50-2@citalvia.com
+DTSTAMP:20261207T130537Z
+DTSTART;TZID=Europe/Madrid:20261208T193000
+DTEND;TZID=Europe/Madrid:20261208T194500
+SUMMARY:Citalvia · IG+FB · Reel «¿Sigue disponible?» 
+DESCRIPTION:Reel «¿Sigue disponible?» \nArchivos y textos: https://clau
+ de.ai/artifact/QysqR5PUJT6MAeFYL771Rv (Semana 7 – 13 dic · Martes 8)
+URL:https://claude.ai/artifact/QysqR5PUJT6MAeFYL771Rv
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:Citalvia · IG+FB · Reel «¿Sigue disponible?» 
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citalvia-w50-3@citalvia.com
+DTSTAMP:20261207T130537Z
+DTSTART;TZID=Europe/Madrid:20261208T210000
+DTEND;TZID=Europe/Madrid:20261208T211500
+SUMMARY:Citalvia · TikTok · Reel «¿Sigue disponible?»
+DESCRIPTION:TikTok · mismo reel · título «¿Sigue disponible? En festi
+ vo» \nArchivos y textos: https://claude.ai/artifact/QysqR5PUJT6MAeFYL771
+ Rv (Semana 7 – 13 dic · Martes 8)
+URL:https://claude.ai/artifact/QysqR5PUJT6MAeFYL771Rv
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:Citalvia · TikTok · Reel «¿Sigue disponible?»
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citalvia-w50-4@citalvia.com
+DTSTAMP:20261207T130537Z
+DTSTART;TZID=Europe/Madrid:20261209T100000
+DTEND;TZID=Europe/Madrid:20261209T101500
+SUMMARY:Citalvia · IG+FB · Historia (Instagram + Facebook)
+DESCRIPTION:Historia (Instagram + Facebook) — Sticker → Enlace: https:
+ //www.citalvia.com/demo/?utm_source=instagram&utm_medium=story · texto 
+ «Pregúntale tú»\nArchivos y textos: https://claude.ai/artifact/QysqR5
+ PUJT6MAeFYL771Rv (Semana 7 – 13 dic · Miércoles 9)
+URL:https://claude.ai/artifact/QysqR5PUJT6MAeFYL771Rv
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:Citalvia · IG+FB · Historia (Instagram + Facebook)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citalvia-w50-5@citalvia.com
+DTSTAMP:20261207T130537Z
+DTSTART;TZID=Europe/Madrid:20261210T083000
+DTEND;TZID=Europe/Madrid:20261210T084500
+SUMMARY:Citalvia · LinkedIn · PDF «Lo que me preguntan las compraventas
+ »
+DESCRIPTION:LinkedIn · documento PDF «Lo que me preguntan las compravent
+ as antes de probar Citalvia» — Publícalo desde tu perfil personal\; d
+ espués la página de Citalvia lo comparte. El enlace\, en el primer come
+ ntario. Súbelo como documento (Añadir documento → PDF) con el título
+  «Lo que me preguntan las compraventas antes de probar Citalvia».\nArch
+ ivos y textos: https://claude.ai/artifact/QysqR5PUJT6MAeFYL771Rv (Semana 
+ 7 – 13 dic · Jueves 10)
+URL:https://claude.ai/artifact/QysqR5PUJT6MAeFYL771Rv
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:Citalvia · LinkedIn · PDF «Lo que me preguntan las comprave
+ ntas»
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citalvia-w50-6@citalvia.com
+DTSTAMP:20261207T130537Z
+DTSTART;TZID=Europe/Madrid:20261210T130000
+DTEND;TZID=Europe/Madrid:20261210T131500
+SUMMARY:Citalvia · IG+FB · Carrusel «5 respuestas que espantan al compr
+ ador» (7 imágenes)
+DESCRIPTION:Carrusel «5 respuestas que espantan al comprador» (7 imágen
+ es)\nArchivos y textos: https://claude.ai/artifact/QysqR5PUJT6MAeFYL771Rv
+  (Semana 7 – 13 dic · Jueves 10)
+URL:https://claude.ai/artifact/QysqR5PUJT6MAeFYL771Rv
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:Citalvia · IG+FB · Carrusel «5 respuestas que espantan al c
+ omprador» (7 imágenes)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citalvia-w50-7@citalvia.com
+DTSTAMP:20261207T130537Z
+DTSTART;TZID=Europe/Madrid:20261210T190000
+DTEND;TZID=Europe/Madrid:20261210T191500
+SUMMARY:Citalvia · TikTok · Carrusel «5 respuestas» (modo foto)
+DESCRIPTION:TikTok · mismo carrusel (modo foto) · título «5 respuestas
+  que espantan al comprador» \nArchivos y textos: https://claude.ai/artif
+ act/QysqR5PUJT6MAeFYL771Rv (Semana 7 – 13 dic · Jueves 10)
+URL:https://claude.ai/artifact/QysqR5PUJT6MAeFYL771Rv
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:Citalvia · TikTok · Carrusel «5 respuestas» (modo foto)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citalvia-w50-8@citalvia.com
+DTSTAMP:20261207T130537Z
+DTSTART;TZID=Europe/Madrid:20261211T183000
+DTEND;TZID=Europe/Madrid:20261211T184500
+SUMMARY:Citalvia · IG+FB + TikTok · Reel «Tu mensaje de ausencia» 
+DESCRIPTION:Reel «Tu mensaje de ausencia» \nTikTok · mismo reel · tít
+ ulo «Tu mensaje de ausencia\, en 3 pasos» \nArchivos y textos: https://
+ claude.ai/artifact/QysqR5PUJT6MAeFYL771Rv (Semana 7 – 13 dic · Viernes
+  11)
+URL:https://claude.ai/artifact/QysqR5PUJT6MAeFYL771Rv
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:Citalvia · IG+FB + TikTok · Reel «Tu mensaje de ausencia» 
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citalvia-w50-9@citalvia.com
+DTSTAMP:20261207T130537Z
+DTSTART;TZID=Europe/Madrid:20261211T200000
+DTEND;TZID=Europe/Madrid:20261211T201500
+SUMMARY:Citalvia · IG+FB · Historia (Instagram + Facebook)
+DESCRIPTION:Historia (Instagram + Facebook) — Sticker → Enlace: https:
+ //www.citalvia.com/demo/?utm_source=instagram&utm_medium=story · texto 
+ «Pruébala»\nArchivos y textos: https://claude.ai/artifact/QysqR5PUJT6M
+ AeFYL771Rv (Semana 7 – 13 dic · Viernes 11)
+URL:https://claude.ai/artifact/QysqR5PUJT6MAeFYL771Rv
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:Citalvia · IG+FB · Historia (Instagram + Facebook)
+END:VALARM
+END:VEVENT
 END:VCALENDAR
