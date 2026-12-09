@@ -1622,4 +1622,25 @@ ACTION:DISPLAY
 DESCRIPTION:Citalvia · IG+FB · Historia (Instagram + Facebook)
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:citalvia-dajoal-llamada-20261210@citalvia.com
+DTSTAMP:20261209T143500Z
+DTSTART;TZID=Europe/Madrid:20261210T100000
+DTEND;TZID=Europe/Madrid:20261210T101500
+SUMMARY:Citalvia · Dajoal Auto · Llamada (10 min)
+DESCRIPTION:Llamar al dueño de Dajoal Auto al 639 391 067 (está de cara a
+ l público: si no puede\, quedar otra hora en el momento).\nEnseñarle su 
+ demo con sus 15 coches: https://www.citalvia.com/probar/?c=dajoal-auto&v=1
+  — cómo contesta\, qué ficha llega y cómo se pone en su web de Dealca
+ r con una línea.\nSi pregunta precio: Esencial 199 € + IVA/mes (hasta 3
+ 0 coches)\, sin permanencia\, con 14 días de prueba gratis.\nSi quiere pr
+ obar: condiciones + DPA\, autorización por escrito para su web de Dealcar
+  y email para los avisos.
+URL:https://www.citalvia.com/probar/?c=dajoal-auto&v=1
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Citalvia · Dajoal Auto · Llamada (10 min)
+END:VALARM
+END:VEVENT
 END:VCALENDAR
